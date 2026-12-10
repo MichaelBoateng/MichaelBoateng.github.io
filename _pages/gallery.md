@@ -583,6 +583,36 @@ nav_order: 4
         </div>
       </div>
 
+      <div class="col">
+        <div class="card h-100">
+          <img src="{{ '/assets/img/friendsgiving_grad_lunch_2026.jpg' | relative_url }}" class="card-img-top" alt="Friendsgiving Lunch for Graduate Students">
+          <div class="card-body">
+            <h5 class="card-title">Friendsgiving Lunch for Grad Students!</h5>
+            <p class="card-text">A wonderful end-of-semester lunch with incredible cultural dishes — samosa, sobolo (hibiscus drink), injera, jollof rice, and waakye — followed by fun presentations on the origins of national flags and tribes in Ghana and Ethiopia!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="{{ '/assets/img/end_of_sem_dinner_grad_sga_2026.jpg' | relative_url }}" class="card-img-top" alt="End of Semester Dinner for Grad Executive Cabinet">
+          <div class="card-body">
+            <h5 class="card-title">End of Semester Dinner — Grad Exec Cabinet!</h5>
+            <p class="card-text">A great evening at Marlow's Tavern with the Vice Presidents of the different groups in the Grad SGA exec cabinet — great meals, wonderful conversations, and a creme brûlée dessert to cap it all off!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="{{ '/assets/img/gtcf_last_meeting_fall_2026.jpg' | relative_url }}" class="card-img-top" alt="Last Meeting of the Semester for GT Christian Fellowship">
+          <div class="card-body">
+            <h5 class="card-title">Final Fellowship Meeting of the Semester!</h5>
+            <p class="card-text">An awesome potluck at the final bible study on Dec. 8th with student leaders and members of Georgia Tech Christian Fellowship — sharing fun and tough moments from the semester and encouraging one another for the final stretch!</p>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </div>
