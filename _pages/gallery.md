@@ -165,10 +165,10 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/GSA_troika.jpg' | relative_url }}" class="card-img-top" alt="GSA Troika: President, EVP, and Chief of Staff">
+          <img src="{{ '/assets/img/gtcf_last_meeting_fall_2026.jpg' | relative_url }}" class="card-img-top" alt="Last Meeting of the Semester for GT Christian Fellowship">
           <div class="card-body">
-            <h5 class="card-title">The Grad SGA Troika — President, EVP, and Chief of Staff!</h5>
-            <p class="card-text">A quick snap with Rosie Kim (President) and Jaime Gonzalez Hodar (Executive Vice President) — the three of us leading the Georgia Tech Graduate Student Government Association Executive Branch for 2026–2027.</p>
+            <h5 class="card-title">Final Fellowship Meeting of the Semester!</h5>
+            <p class="card-text">An awesome potluck at the final bible study on Dec. 8th with student leaders and members of Georgia Tech Christian Fellowship — sharing fun and tough moments from the semester and encouraging one another for the final stretch!</p>
           </div>
         </div>
       </div>
@@ -195,10 +195,10 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/gtcf_last_meeting_fall_2026.jpg' | relative_url }}" class="card-img-top" alt="Last Meeting of the Semester for GT Christian Fellowship">
+          <img src="{{ '/assets/img/GSA_troika.jpg' | relative_url }}" class="card-img-top" alt="GSA Troika: President, EVP, and Chief of Staff">
           <div class="card-body">
-            <h5 class="card-title">Final Fellowship Meeting of the Semester!</h5>
-            <p class="card-text">An awesome potluck at the final bible study on Dec. 8th with student leaders and members of Georgia Tech Christian Fellowship — sharing fun and tough moments from the semester and encouraging one another for the final stretch!</p>
+            <h5 class="card-title">The Grad SGA Troika — President, EVP, and Chief of Staff!</h5>
+            <p class="card-text">A quick snap with Rosie Kim (President) and Jaime Gonzalez Hodar (Executive Vice President) — the three of us leading the Georgia Tech Graduate Student Government Association Executive Branch for 2026–2027.</p>
           </div>
         </div>
       </div>
