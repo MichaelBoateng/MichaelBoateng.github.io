@@ -598,7 +598,7 @@ nav_order: 4
           <img src="{{ '/assets/img/grad_game_night_thanksgiving_2026.jpg' | relative_url }}" class="card-img-top" alt="Grad Student Game Night before Thanksgiving 2026">
           <div class="card-body">
             <h5 class="card-title">Game Night Before Thanksgiving!</h5>
-            <p class="card-text">Wrapping up fall 2026 with a grad student game night — Thanksgiving vibes in the air, great company, and the perfect way to unwind before the holiday break!</p>
+            <p class="card-text">Wrapping up fall 2026 with a grad student game night — Thanksgiving vibes in the air, great company, and the perfect way to unwind before the holiday break! We kicked things off with some fun guessing games, then jumped into an online cooking challenge where everyone went solo first before splitting into teams. Competitive, chaotic, and absolutely delightful!</p>
           </div>
         </div>
       </div>
