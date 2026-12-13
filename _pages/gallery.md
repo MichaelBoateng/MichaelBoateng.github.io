@@ -74,7 +74,7 @@ nav_order: 4
       
       <div class="col">
         <div class="card h-100">
-          <img src="{{ ‘/assets/img/chicago_argonne_training.jpg’ | relative_url }}" class="card-img-top" alt="Sightseeing in Chicago during Argonne Training">
+          <img src="{{ '/assets/img/chicago_argonne_training.jpg' | relative_url }}" class="card-img-top" alt="Sightseeing in Chicago during Argonne Training">
           <div class="card-body">
             <h5 class="card-title">Back in Chicago for Argonne Training!</h5>
             <p class="card-text">Sightseeing around Chicago with friends during the Argonne National Lab training program. The city never gets old!</p>
@@ -84,7 +84,7 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ ‘/assets/img/chicago_river_cyberforce.jpg’ | relative_url }}" class="card-img-top" alt="Chicago River Visit during DoE CyberForce Hackathon">
+          <img src="{{ '/assets/img/chicago_river_cyberforce.jpg' | relative_url }}" class="card-img-top" alt="Chicago River Visit during DoE CyberForce Hackathon">
           <div class="card-body">
             <h5 class="card-title">Chicago River — DoE CyberForce Hackathon!</h5>
             <p class="card-text">A quick visit to the Chicago River with friends during the DoE-sponsored CyberForce Hackathon. Great break between long hacking sessions!</p>
@@ -94,7 +94,7 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ ‘/assets/img/chicago_downtown_argonne.jpg’ | relative_url }}" class="card-img-top" alt="Exploring Downtown Chicago during Argonne Visit">
+          <img src="{{ '/assets/img/chicago_downtown_argonne.jpg' | relative_url }}" class="card-img-top" alt="Exploring Downtown Chicago during Argonne Visit">
           <div class="card-body">
             <h5 class="card-title">Exploring Downtown Chicago!</h5>
             <p class="card-text">Taking in the Chicago skyline and architecture during the Argonne Training visit. Always something new to discover in the Loop!</p>
