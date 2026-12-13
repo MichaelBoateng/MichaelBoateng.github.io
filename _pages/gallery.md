@@ -24,20 +24,20 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/phd_proposal_ece_board.jpg' | relative_url }}" class="card-img-top" alt="After Successful PhD Proposal in front of ECE Department Display Board">
+          <img src="{{ '/assets/img/phd_proposal_friends_support.jpg' | relative_url }}" class="card-img-top" alt="Group photo with friends after PhD Proposal">
           <div class="card-body">
-            <h5 class="card-title">PhD Proposal — Passed!</h5>
-            <p class="card-text">Standing in front of the Georgia Tech ECE Department display board after successfully defending my PhD proposal! Approved by my committee — Profs. Van Hentenryck, Molzahn, Crozier, and Meliopoulos — in September 2026. One giant step closer to the finish line!</p>
+            <h5 class="card-title">Thank You for the Support!</h5>
+            <p class="card-text">Group photo with some amazing friends who showed up to cheer me on during my PhD proposal. The journey is never a solo one — grateful for every bit of encouragement along the way!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/phd_proposal_friends_support.jpg' | relative_url }}" class="card-img-top" alt="Group photo with friends after PhD Proposal">
+          <img src="{{ '/assets/img/ai4opt_end_of_sem_dinner_pelicana.jpg' | relative_url }}" class="card-img-top" alt="AI4OPT End of Semester Dinner at Pelicana Chicken">
           <div class="card-body">
-            <h5 class="card-title">Thank You for the Support!</h5>
-            <p class="card-text">Group photo with some amazing friends who showed up to cheer me on during my PhD proposal. The journey is never a solo one — grateful for every bit of encouragement along the way!</p>
+            <h5 class="card-title">AI4OPT End of Semester Dinner!</h5>
+            <p class="card-text">A great way to wrap up our final gathering — shared some amazing Korean rice cakes, fried rice, and chicken at Pelicana. The restaurant even gave us coffee on the house. Wonderful times with the AI4OPT team!</p>
           </div>
         </div>
       </div>
