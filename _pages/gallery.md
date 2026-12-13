@@ -74,7 +74,7 @@ nav_order: 4
       
       <div class="col">
         <div class="card h-100">
-          <img src="{{ ‘/assets/img/Back_in_Chicago_for_an_Argonne_Lab_Training_fun_siteseeing_with_friends.JPG’ | relative_url }}" class="card-img-top" alt="Sightseeing in Chicago during Argonne Training">
+          <img src="{{ ‘/assets/img/chicago_argonne_training.jpg’ | relative_url }}" class="card-img-top" alt="Sightseeing in Chicago during Argonne Training">
           <div class="card-body">
             <h5 class="card-title">Back in Chicago for Argonne Training!</h5>
             <p class="card-text">Sightseeing around Chicago with friends during the Argonne National Lab training program. The city never gets old!</p>
@@ -84,7 +84,7 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ ‘/assets/img/Chicago_River_Visit_with_Friends_during_DoE_sponsored_CyberForce_Hackathon.jpg’ | relative_url }}" class="card-img-top" alt="Chicago River Visit during DoE CyberForce Hackathon">
+          <img src="{{ ‘/assets/img/chicago_river_cyberforce.jpg’ | relative_url }}" class="card-img-top" alt="Chicago River Visit during DoE CyberForce Hackathon">
           <div class="card-body">
             <h5 class="card-title">Chicago River — DoE CyberForce Hackathon!</h5>
             <p class="card-text">A quick visit to the Chicago River with friends during the DoE-sponsored CyberForce Hackathon. Great break between long hacking sessions!</p>
@@ -94,7 +94,7 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ ‘/assets/img/Exploring_Downtown_Chicago_during_Argonne_Training_Visit.JPG’ | relative_url }}" class="card-img-top" alt="Exploring Downtown Chicago during Argonne Visit">
+          <img src="{{ ‘/assets/img/chicago_downtown_argonne.jpg’ | relative_url }}" class="card-img-top" alt="Exploring Downtown Chicago during Argonne Visit">
           <div class="card-body">
             <h5 class="card-title">Exploring Downtown Chicago!</h5>
             <p class="card-text">Taking in the Chicago skyline and architecture during the Argonne Training visit. Always something new to discover in the Loop!</p>
@@ -204,20 +204,20 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Sushi_Night_with_Friends_after_completing_first_week_of_High_performance_computing_workshop.JPG' | relative_url }}" class="card-img-top" alt="Sushi Night after HPC Workshop Week One">
+          <img src="{{ '/assets/img/Completed_Internship_at_Los_Alamos_National_Lab_had_fun_discussions_with_amazing_scientists_in_the_land_of_enchantment.jpg' | relative_url }}" class="card-img-top" alt="Internship at Los Alamos National Lab">
           <div class="card-body">
-            <h5 class="card-title">Sushi Night after Week One of HPC Workshop!</h5>
-            <p class="card-text">Celebrating the end of a packed first week of the High-Performance Computing workshop with friends over sushi in Chicago. Well earned!</p>
+            <h5 class="card-title">Internship at Los Alamos National Lab!</h5>
+            <p class="card-text">Wrapping up my internship at Los Alamos National Laboratory with great conversations and memories from the Land of Enchantment, New Mexico.</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Completed_Internship_at_Los_Alamos_National_Lab_had_fun_discussions_with_amazing_scientists_in_the_land_of_enchantment.jpg' | relative_url }}" class="card-img-top" alt="Internship at Los Alamos National Lab">
+          <img src="{{ '/assets/img/Sushi_Night_with_Friends_after_completing_first_week_of_High_performance_computing_workshop.JPG' | relative_url }}" class="card-img-top" alt="Sushi Night after HPC Workshop Week One">
           <div class="card-body">
-            <h5 class="card-title">Internship at Los Alamos National Lab!</h5>
-            <p class="card-text">Wrapping up my internship at Los Alamos National Laboratory with great conversations and memories from the Land of Enchantment, New Mexico.</p>
+            <h5 class="card-title">Sushi Night after Week One of HPC Workshop!</h5>
+            <p class="card-text">Celebrating the end of a packed first week of the High-Performance Computing workshop with friends over sushi in Chicago. Well earned!</p>
           </div>
         </div>
       </div>
