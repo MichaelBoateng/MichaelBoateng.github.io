@@ -165,20 +165,20 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/01_fellowship_final_meet.jpg' | relative_url }}" class="card-img-top" alt="Last Meeting of the Semester for GT Christian Fellowship">
+          <img src="{{ '/assets/img/friendsgiving_grad_lunch_2026.jpg' | relative_url }}" class="card-img-top" alt="Friendsgiving Lunch for Graduate Students">
           <div class="card-body">
-            <h5 class="card-title">Final Fellowship Meeting of the Semester!</h5>
-            <p class="card-text">An awesome potluck at the final bible study on Dec. 8th with student leaders and members of Georgia Tech Christian Fellowship — sharing fun and tough moments from the semester and encouraging one another for the final stretch!</p>
+            <h5 class="card-title">Friendsgiving Lunch for Grad Students!</h5>
+            <p class="card-text">A wonderful end-of-semester lunch with incredible cultural dishes — samosa, sobolo (hibiscus drink), injera, jollof rice, and waakye — followed by fun presentations on the origins of national flags and tribes in Ghana and Ethiopia!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/friendsgiving_grad_lunch_2026.jpg' | relative_url }}" class="card-img-top" alt="Friendsgiving Lunch for Graduate Students">
+          <img src="{{ '/assets/img/01_fellowship_final_meet.jpg' | relative_url }}" class="card-img-top" alt="Last Meeting of the Semester for GT Christian Fellowship">
           <div class="card-body">
-            <h5 class="card-title">Friendsgiving Lunch for Grad Students!</h5>
-            <p class="card-text">A wonderful end-of-semester lunch with incredible cultural dishes — samosa, sobolo (hibiscus drink), injera, jollof rice, and waakye — followed by fun presentations on the origins of national flags and tribes in Ghana and Ethiopia!</p>
+            <h5 class="card-title">Final Fellowship Meeting of the Semester!</h5>
+            <p class="card-text">An awesome potluck at the final bible study on Dec. 8th with student leaders and members of Georgia Tech Christian Fellowship — sharing fun and tough moments from the semester and encouraging one another for the final stretch!</p>
           </div>
         </div>
       </div>
@@ -355,20 +355,20 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/A_visit_from_ProfPriya_Donti_from_MIT_to_my_second_lab_at_Georgia_Tech_the_GOAL.jpg' | relative_url }}" class="card-img-top" alt="Visit from Prof. Priya Donti">
+          <img src="{{ '/assets/img/Michael_Audrey_research.jpeg' | relative_url }}" class="card-img-top" alt="MPower Boards research with Audrey Vu">
           <div class="card-body">
-            <h5 class="card-title">Visit from Prof. Priya Donti!</h5>
-            <p class="card-text">A visit from Prof. Priya Donti from MIT to my second lab at Georgia Tech, the Grid Optimization and Algorithms Lab. It is always great to interact with her and bounce ideas around.</p>
+            <h5 class="card-title">Bringing Power Grids to Life with MPower Boards!</h5>
+            <p class="card-text">Excited to work with my undergraduate research assistant Audrey Vu (ECE GT, 2028) and Prof. Molzahn on MPower Boards, a hands-on platform using 3D printing, LEDs, and real-time simulations to make power systems more interactive and engaging.</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Michael_Audrey_research.jpeg' | relative_url }}" class="card-img-top" alt="MPower Boards research with Audrey Vu">
+          <img src="{{ '/assets/img/A_visit_from_ProfPriya_Donti_from_MIT_to_my_second_lab_at_Georgia_Tech_the_GOAL.jpg' | relative_url }}" class="card-img-top" alt="Visit from Prof. Priya Donti">
           <div class="card-body">
-            <h5 class="card-title">Bringing Power Grids to Life with MPower Boards!</h5>
-            <p class="card-text">Excited to work with my undergraduate research assistant Audrey Vu (ECE GT, 2028) and Prof. Molzahn on MPower Boards, a hands-on platform using 3D printing, LEDs, and real-time simulations to make power systems more interactive and engaging.</p>
+            <h5 class="card-title">Visit from Prof. Priya Donti!</h5>
+            <p class="card-text">A visit from Prof. Priya Donti from MIT to my second lab at Georgia Tech, the Grid Optimization and Algorithms Lab. It is always great to interact with her and bounce ideas around.</p>
           </div>
         </div>
       </div>
@@ -405,20 +405,20 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/CreateX_demo_day_booth.jpg' | relative_url }}" class="card-img-top" alt="Create-X Demo Day Booth Setup">
+          <img src="{{ '/assets/img/MPowerBoards_team.jpg' | relative_url }}" class="card-img-top" alt="MPower Boards Team with Three Flagship Boards">
           <div class="card-body">
-            <h5 class="card-title">Create-X Demo Day: MPower Boards Goes Live!</h5>
-            <p class="card-text">Set up our booth at the Create-X Demo Day to showcase MPower Boards — a hands-on power systems platform for visualizing and physically implementing real power grid topologies.</p>
+            <h5 class="card-title">Team MPower Boards — Three Flagship Boards!</h5>
+            <p class="card-text">The MPower Boards team posing with our three flagship boards, each modeled after real system operators covering the entire United States and Canada.</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/MPowerBoards_team.jpg' | relative_url }}" class="card-img-top" alt="MPower Boards Team with Three Flagship Boards">
+          <img src="{{ '/assets/img/CreateX_demo_day_booth.jpg' | relative_url }}" class="card-img-top" alt="Create-X Demo Day Booth Setup">
           <div class="card-body">
-            <h5 class="card-title">Team MPower Boards — Three Flagship Boards!</h5>
-            <p class="card-text">The MPower Boards team posing with our three flagship boards, each modeled after real system operators covering the entire United States and Canada.</p>
+            <h5 class="card-title">Create-X Demo Day: MPower Boards Goes Live!</h5>
+            <p class="card-text">Set up our booth at the Create-X Demo Day to showcase MPower Boards — a hands-on power systems platform for visualizing and physically implementing real power grid topologies.</p>
           </div>
         </div>
       </div>
