@@ -165,7 +165,7 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/gtcf_last_meeting_fall_2026.jpg' | relative_url }}" class="card-img-top" alt="Last Meeting of the Semester for GT Christian Fellowship">
+          <img src="{{ '/assets/img/01_fellowship_final_meet.jpg' | relative_url }}" class="card-img-top" alt="Last Meeting of the Semester for GT Christian Fellowship">
           <div class="card-body">
             <h5 class="card-title">Final Fellowship Meeting of the Semester!</h5>
             <p class="card-text">An awesome potluck at the final bible study on Dec. 8th with student leaders and members of Georgia Tech Christian Fellowship — sharing fun and tough moments from the semester and encouraging one another for the final stretch!</p>
