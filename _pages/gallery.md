@@ -44,30 +44,30 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/christmas_party_playing_the_othello_game.jpg' | relative_url }}" class="card-img-top" alt="Game Night">
+          <img src="{{ '/assets/img/GSA_troika.jpg' | relative_url }}" class="card-img-top" alt="GSA Troika: President, EVP, and Chief of Staff">
           <div class="card-body">
-            <h5 class="card-title">Game Night!</h5>
-            <p class="card-text">Having fun with board games during our Christmas party. Nothing beats a good strategy game to bring the research group together for some friendly competition!</p>
+            <h5 class="card-title">The Grad SGA Troika — President, EVP, and Chief of Staff!</h5>
+            <p class="card-text">A quick snap with Rosie Kim (President) and Jaime Gonzalez Hodar (Executive Vice President) — the three of us leading the Georgia Tech Graduate Student Government Association Executive Branch for 2026–2027.</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Dr.Molzahns_birthday_party_surpise.jpg' | relative_url }}" class="card-img-top" alt="Surprise Birthday Party">
+          <img src="{{ '/assets/img/Tech_Tower_photoshoot.jpg' | relative_url }}" class="card-img-top" alt="Photoshoot in front of GT's Tech Tower">
           <div class="card-body">
-            <h5 class="card-title">Surprise Birthday Celebration!</h5>
-            <p class="card-text">We surprised Prof. Molzahn for his birthday! It's always great to celebrate our amazing advisor who makes research both challenging and enjoyable.</p>
+            <h5 class="card-title">Photoshoot at Georgia Tech's Iconic Tech Tower!</h5>
+            <p class="card-text">Striking a pose in front of Tech Tower — Georgia Tech's most recognizable landmark. Fun fact: the "T" in "TECH" has been stolen by students multiple times since it was first installed, becoming one of the most beloved traditions on campus!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/group_photo_Dr.Molzahns_home_christmas_party.jpg' | relative_url }}" class="card-img-top" alt="Christmas Party Group Photo">
+          <img src="{{ '/assets/img/GSA_executive_cabinet_2026.jpg' | relative_url }}" class="card-img-top" alt="Grad SGA Executive Cabinet 2026-2027">
           <div class="card-body">
-            <h5 class="card-title">Christmas Party!</h5>
-            <p class="card-text">Our research group Christmas celebration at Prof. Molzahn's house. These get-togethers are the best way to unwind after long hours in the lab and bond as a team!</p>
+            <h5 class="card-title">Grad SGA Executive Cabinet 2026–2027!</h5>
+            <p class="card-text">Group photo with the full Grad SGA Executive Cabinet — the Presidency and Committee Vice Presidents for Communications, Conference Funds, Events, Student Life, and Academic Affairs, all working together to represent Georgia Tech's graduate student body.</p>
           </div>
         </div>
       </div>
@@ -105,30 +105,30 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Quantum_talk.jpeg' | relative_url }}" class="card-img-top" alt="PhD Thesis Defense on Quantum Computing and Unit Commitment">
+          <img src="{{ '/assets/img/christmas_party_playing_the_othello_game.jpg' | relative_url }}" class="card-img-top" alt="Game Night">
           <div class="card-body">
-            <h5 class="card-title">Quantum Computing Meets Power Grids — Lab Thesis Defense!</h5>
-            <p class="card-text">Attending the PhD thesis defense of my AI4OPT labmate Rosemary Barrass — combining quantum computing with advanced decomposition methods to tackle the Unit Commitment problem for combined-cycle generators in today's volatile, large-scale grid. Incredible work!</p>
+            <h5 class="card-title">Game Night!</h5>
+            <p class="card-text">Having fun with board games during our Christmas party. Nothing beats a good strategy game to bring the research group together for some friendly competition!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/grad_game_night_thanksgiving_2026.jpg' | relative_url }}" class="card-img-top" alt="Grad Student Game Night before Thanksgiving 2026">
+          <img src="{{ '/assets/img/Dr.Molzahns_birthday_party_surpise.jpg' | relative_url }}" class="card-img-top" alt="Surprise Birthday Party">
           <div class="card-body">
-            <h5 class="card-title">Game Night Before Thanksgiving!</h5>
-            <p class="card-text">Wrapping up fall 2026 with a grad student game night — Thanksgiving vibes in the air, great company, and the perfect way to unwind before the holiday break!</p>
+            <h5 class="card-title">Surprise Birthday Celebration!</h5>
+            <p class="card-text">We surprised Prof. Molzahn for his birthday! It's always great to celebrate our amazing advisor who makes research both challenging and enjoyable.</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/AD_SGA.jpg' | relative_url }}" class="card-img-top" alt="Grad SGA visit to Georgia Tech Athletics Fanning Center">
+          <img src="{{ '/assets/img/group_photo_Dr.Molzahns_home_christmas_party.jpg' | relative_url }}" class="card-img-top" alt="Christmas Party Group Photo">
           <div class="card-body">
-            <h5 class="card-title">Grad SGA Meets Georgia Tech Athletics!</h5>
-            <p class="card-text">Representing Grad SGA at the Thomas A. Fanning Student Athlete Performance Center — a great visit with the Georgia Tech Athletics Department, capped off with an invite to the Athletic Director's tailgate ahead of the final home football game of the season!</p>
+            <h5 class="card-title">Christmas Party!</h5>
+            <p class="card-text">Our research group Christmas celebration at Prof. Molzahn's house. These get-togethers are the best way to unwind after long hours in the lab and bond as a team!</p>
           </div>
         </div>
       </div>
@@ -586,30 +586,30 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/GSA_troika.jpg' | relative_url }}" class="card-img-top" alt="GSA Troika: President, EVP, and Chief of Staff">
+          <img src="{{ '/assets/img/Quantum_talk.jpeg' | relative_url }}" class="card-img-top" alt="PhD Thesis Defense on Quantum Computing and Unit Commitment">
           <div class="card-body">
-            <h5 class="card-title">The Grad SGA Troika — President, EVP, and Chief of Staff!</h5>
-            <p class="card-text">A quick snap with Rosie Kim (President) and Jaime Gonzalez Hodar (Executive Vice President) — the three of us leading the Georgia Tech Graduate Student Government Association Executive Branch for 2026–2027.</p>
+            <h5 class="card-title">Quantum Computing Meets Power Grids — Lab Thesis Defense!</h5>
+            <p class="card-text">Attending the PhD thesis defense of my AI4OPT labmate Rosemary Barrass — combining quantum computing with advanced decomposition methods to tackle the Unit Commitment problem for combined-cycle generators in today's volatile, large-scale grid. Incredible work!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Tech_Tower_photoshoot.jpg' | relative_url }}" class="card-img-top" alt="Photoshoot in front of GT's Tech Tower">
+          <img src="{{ '/assets/img/grad_game_night_thanksgiving_2026.jpg' | relative_url }}" class="card-img-top" alt="Grad Student Game Night before Thanksgiving 2026">
           <div class="card-body">
-            <h5 class="card-title">Photoshoot at Georgia Tech's Iconic Tech Tower!</h5>
-            <p class="card-text">Striking a pose in front of Tech Tower — Georgia Tech's most recognizable landmark. Fun fact: the "T" in "TECH" has been stolen by students multiple times since it was first installed, becoming one of the most beloved traditions on campus!</p>
+            <h5 class="card-title">Game Night Before Thanksgiving!</h5>
+            <p class="card-text">Wrapping up fall 2026 with a grad student game night — Thanksgiving vibes in the air, great company, and the perfect way to unwind before the holiday break!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/GSA_executive_cabinet_2026.jpg' | relative_url }}" class="card-img-top" alt="Grad SGA Executive Cabinet 2026-2027">
+          <img src="{{ '/assets/img/AD_SGA.jpg' | relative_url }}" class="card-img-top" alt="Grad SGA visit to Georgia Tech Athletics Fanning Center">
           <div class="card-body">
-            <h5 class="card-title">Grad SGA Executive Cabinet 2026–2027!</h5>
-            <p class="card-text">Group photo with the full Grad SGA Executive Cabinet — the Presidency and Committee Vice Presidents for Communications, Conference Funds, Events, Student Life, and Academic Affairs, all working together to represent Georgia Tech's graduate student body.</p>
+            <h5 class="card-title">Grad SGA Meets Georgia Tech Athletics!</h5>
+            <p class="card-text">Representing Grad SGA at the Thomas A. Fanning Student Athlete Performance Center — a great visit with the Georgia Tech Athletics Department, capped off with an invite to the Athletic Director's tailgate ahead of the final home football game of the season!</p>
           </div>
         </div>
       </div>
