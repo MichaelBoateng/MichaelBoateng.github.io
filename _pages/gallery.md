@@ -74,31 +74,30 @@ nav_order: 4
       
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/GOAL.jpeg' | relative_url }}" class="card-img-top" alt="GOAL Lab PhD Defense Celebration">
+          <img src="{{ ‘/assets/img/Back_in_Chicago_for_an_Argonne_Lab_Training_fun_siteseeing_with_friends.JPG’ | relative_url }}" class="card-img-top" alt="Sightseeing in Chicago during Argonne Training">
           <div class="card-body">
-            <h5 class="card-title">Celebrating Dr. Alejandro’s PhD Defense!</h5>
-            <p class="card-text">Celebrating a labmate's successful PhD defense at AltaToro in Atlanta, GA with the GOAL Lab. Congratulations again, Dr. Alejandro!</p>
+            <h5 class="card-title">Back in Chicago for Argonne Training!</h5>
+            <p class="card-text">Sightseeing around Chicago with friends during the Argonne National Lab training program. The city never gets old!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/yalda.jpg' | relative_url }}" class="card-img-top" alt="Persian Dinner with AI4OPT Labmates at Yalda Restaurant">
+          <img src="{{ ‘/assets/img/Chicago_River_Visit_with_Friends_during_DoE_sponsored_CyberForce_Hackathon.jpg’ | relative_url }}" class="card-img-top" alt="Chicago River Visit during DoE CyberForce Hackathon">
           <div class="card-body">
-            <h5 class="card-title">Persian Dinner with AI4OPT Labmates!</h5>
-            <p class="card-text">Enjoying a Persian dinner with AI4OPT labmates at Yalda Restaurant, bringing together different factions of our AI divisions across Energy, Manufacturing, and Healthcare.</p>
+            <h5 class="card-title">Chicago River — DoE CyberForce Hackathon!</h5>
+            <p class="card-text">A quick visit to the Chicago River with friends during the DoE-sponsored CyberForce Hackathon. Great break between long hacking sessions!</p>
           </div>
         </div>
       </div>
 
-
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Ana_M.jpg' | relative_url }}" class="card-img-top" alt="CTL Faculty Awards Ceremony">
+          <img src="{{ ‘/assets/img/Exploring_Downtown_Chicago_during_Argonne_Training_Visit.JPG’ | relative_url }}" class="card-img-top" alt="Exploring Downtown Chicago during Argonne Visit">
           <div class="card-body">
-            <h5 class="card-title">Reunited with a Mentor!</h5>
-            <p class="card-text">So great to reconnect with my former GT faculty from my first year in the PhD, Ana Mazmishvili, at the Center for Teaching and Learning Faculty Awards ceremony. Always inspiring to celebrate great educators!</p>
+            <h5 class="card-title">Exploring Downtown Chicago!</h5>
+            <p class="card-text">Taking in the Chicago skyline and architecture during the Argonne Training visit. Always something new to discover in the Loop!</p>
           </div>
         </div>
       </div>
@@ -165,30 +164,30 @@ nav_order: 4
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Back_in_Chicago_for_an_Argonne_Lab_Training_fun_siteseeing_with_friends.JPG' | relative_url }}" class="card-img-top" alt="Sightseeing in Chicago during Argonne Training">
+          <img src="{{ '/assets/img/GOAL.jpeg' | relative_url }}" class="card-img-top" alt="GOAL Lab PhD Defense Celebration">
           <div class="card-body">
-            <h5 class="card-title">Back in Chicago for Argonne Training!</h5>
-            <p class="card-text">Sightseeing around Chicago with friends during the Argonne National Lab training program. The city never gets old!</p>
+            <h5 class="card-title">Celebrating Dr. Alejandro's PhD Defense!</h5>
+            <p class="card-text">Celebrating a labmate's successful PhD defense at AltaToro in Atlanta, GA with the GOAL Lab. Congratulations again, Dr. Alejandro!</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Chicago_River_Visit_with_Friends_during_DoE_sponsored_CyberForce_Hackathon.jpg' | relative_url }}" class="card-img-top" alt="Chicago River Visit during DoE CyberForce Hackathon">
+          <img src="{{ '/assets/img/yalda.jpg' | relative_url }}" class="card-img-top" alt="Persian Dinner with AI4OPT Labmates at Yalda Restaurant">
           <div class="card-body">
-            <h5 class="card-title">Chicago River — DoE CyberForce Hackathon!</h5>
-            <p class="card-text">A quick visit to the Chicago River with friends during the DoE-sponsored CyberForce Hackathon. Great break between long hacking sessions!</p>
+            <h5 class="card-title">Persian Dinner with AI4OPT Labmates!</h5>
+            <p class="card-text">Enjoying a Persian dinner with AI4OPT labmates at Yalda Restaurant, bringing together different factions of our AI divisions across Energy, Manufacturing, and Healthcare.</p>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="card h-100">
-          <img src="{{ '/assets/img/Exploring_Downtown_Chicago_during_Argonne_Training_Visit.JPG' | relative_url }}" class="card-img-top" alt="Exploring Downtown Chicago during Argonne Visit">
+          <img src="{{ '/assets/img/Ana_M.jpg' | relative_url }}" class="card-img-top" alt="CTL Faculty Awards Ceremony">
           <div class="card-body">
-            <h5 class="card-title">Exploring Downtown Chicago!</h5>
-            <p class="card-text">Taking in the Chicago skyline and architecture during the Argonne Training visit. Always something new to discover in the Loop!</p>
+            <h5 class="card-title">Reunited with a Mentor!</h5>
+            <p class="card-text">So great to reconnect with my former GT faculty from my first year in the PhD, Ana Mazmishvili, at the Center for Teaching and Learning Faculty Awards ceremony. Always inspiring to celebrate great educators!</p>
           </div>
         </div>
       </div>
